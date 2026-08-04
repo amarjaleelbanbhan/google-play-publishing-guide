@@ -58,6 +58,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({
             placeholder="Search guide steps, policies, FAQs, 16KB rules..."
             value={query}
             onChange={(e) => setQuery(e.target.value)}
+            aria-label="Search guide steps, policies, FAQs"
             className="w-full bg-transparent text-sm font-medium text-zinc-900 dark:text-zinc-100 placeholder-zinc-400 focus:outline-none"
           />
           {query && (
