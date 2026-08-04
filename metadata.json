@@ -1,0 +1,6 @@
+{
+  "name": "Google Play Publishing Guide",
+  "description": "Comprehensive, interactive, 2026-ready guide and checklist for publishing Android apps to Google Play Console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
